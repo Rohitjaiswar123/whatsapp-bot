@@ -1,0 +1,6 @@
+node_modules/
+.env
+auth_info/
+service-account.json
+processed_ids.json
+*.log
